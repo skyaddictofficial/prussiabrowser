@@ -1,2 +1,3 @@
-# prussiabrowser
-A brand new browser in development.
+# Prussia Browser
+A brand new browser in development, uses WebView2 for the engine and much more...
+This project is closed-source as i dont plan to make it open source.
